@@ -1,6 +1,6 @@
 # Audio Studio Pro (C# / WPF)
 
-Convertitore audio con download da YouTube, in **C# + WPF (.NET 8)**
+Convertitore audio con download da YouTube, in **C#  (.NET 8)**
 interfaccia dark con sidebar,
 resa nativa, professionale e con installer.
 
