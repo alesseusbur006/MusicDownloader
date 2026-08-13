@@ -1,0 +1,11 @@
+## .NET / build output
+bin/
+obj/
+publish/
+dist/
+*.user
+
+## IDE
+.vs/
+.idea/
+*.suo
