@@ -1,7 +1,7 @@
 # Audio Studio Pro (C# / WPF)
 
-Convertitore audio con download da YouTube, riscritto in **C# + WPF (.NET 8)**
-partendo dall'originale Python/Tkinter. Stessa interfaccia dark con sidebar,
+Convertitore audio con download da YouTube, in **C# + WPF (.NET 8)**
+interfaccia dark con sidebar,
 resa nativa, professionale e con installer.
 
 ![formats](https://img.shields.io/badge/formati-MP3%20WAV%20FLAC%20OGG%20AAC-2563eb)
